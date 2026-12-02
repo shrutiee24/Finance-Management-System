@@ -1,6 +1,6 @@
 from sqlalchemy import create_engine
 from sqlalchemy.orm import declarative_base, sessionmaker
-from backend.app.core.config import settings
+from app.core.config import settings
 
 # Engine setup with check_same_thread for SQLite
 connect_args = {}
