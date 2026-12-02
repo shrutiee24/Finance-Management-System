@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-from backend.app.core.config import settings
+from app.core.config import settings
 from backend.app.core.database import engine, Base
 import backend.app.models.models  # Ensure all models are registered
 
